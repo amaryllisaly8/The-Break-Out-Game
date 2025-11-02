@@ -1,0 +1,10 @@
+c:\users\lyngr\onedrive\documents\visual studio 2010\Projects\BRICKGAME\BRICKGAME\bin\Debug\BRICKGAME.exe
+c:\users\lyngr\onedrive\documents\visual studio 2010\Projects\BRICKGAME\BRICKGAME\bin\Debug\BRICKGAME.pdb
+c:\users\lyngr\onedrive\documents\visual studio 2010\Projects\BRICKGAME\BRICKGAME\bin\Debug\BRICKGAME.xml
+c:\users\lyngr\onedrive\documents\visual studio 2010\Projects\BRICKGAME\BRICKGAME\obj\x86\Debug\BRICKGAME.Form1.resources
+c:\users\lyngr\onedrive\documents\visual studio 2010\Projects\BRICKGAME\BRICKGAME\obj\x86\Debug\BRICKGAME.Resources.resources
+c:\users\lyngr\onedrive\documents\visual studio 2010\Projects\BRICKGAME\BRICKGAME\obj\x86\Debug\BRICKGAME.vbproj.GenerateResource.Cache
+c:\users\lyngr\onedrive\documents\visual studio 2010\Projects\BRICKGAME\BRICKGAME\obj\x86\Debug\BRICKGAME.exe
+c:\users\lyngr\onedrive\documents\visual studio 2010\Projects\BRICKGAME\BRICKGAME\obj\x86\Debug\BRICKGAME.xml
+c:\users\lyngr\onedrive\documents\visual studio 2010\Projects\BRICKGAME\BRICKGAME\obj\x86\Debug\BRICKGAME.pdb
+c:\users\lyngr\onedrive\documents\visual studio 2010\Projects\BRICKGAME\BRICKGAME\obj\x86\Debug\BRICKGAME.Form2.resources
